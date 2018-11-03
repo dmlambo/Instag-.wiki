@@ -5,9 +5,10 @@ To enable individuals to store and categorize sets of hashtags with a simple wiz
 ## Non-Purpose
 Instag does not serve to increase your popularity, make you money, or make any promises whatsoever. It will not be pre-loaded with common hashtags (though sharing lists may be a worthwhile feature). 
 ## Initial Design (Subject to revision)
-The user is presented with a treed list of categories, which offers two modes of interaction: modification, or selection. While selecting, the user can also choose to modify a given list of hashtags. When selection of hashtags is completed, the user is presented a second page where the number of hashtags is always present, and a simple interaction model is used to add or remove hashtags. If the user continues from this next page with more than 30 hashtags, the option to copy the first 30 is presented.
+The user is presented with a treed list of categories, which offers two modes of interaction: modification, or selection. During selection, the user is presented with options to prioritize sets of hashtags, and a simple shuffle and clipboard mechanism finalizes the interaction. The number of hashtags in the selection somehow denoted, and a simple interaction model is used to add or remove hashtags. If the user proceeds to copy with more than 30 hashtags selected, the first n will copied, configurable via settings.
 ## Stretch Goals (AKA Scope-creep)
 * Barring Instagram API limitations, the ability to find related hashtags could be added.
 * Post compose mode, which gives visual hints as to where line breaks and ellipses will appear. (Think 'Swipe Left <-')
 * Sharing lists, and/or storing lists.
+* Storing user data in Google servers. (will backup work by default?) 
 
