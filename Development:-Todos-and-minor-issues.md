@@ -17,4 +17,5 @@ Before I start opening issues, this will serve as a soundboard/whiteboard as dev
 * Add Stack navigation to settings?
 * Take a crack at better themeing
 * Change Readme to something that means something.
-* In using it briefly, it seems like an easy way to discount tags is in order. Segmentation is cumbersome, since there's no easy way to move trees around. 
+* In using it briefly, it seems like an easy way to discount tags is in order. Segmentation is cumbersome, since there's no easy way to move trees around.
+* Some way to show there are children. 
