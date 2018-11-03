@@ -13,4 +13,5 @@ Before I start opening issues, this will serve as a soundboard/whiteboard as dev
 * Hook up Select Above/Below, and maybe add a default option to make it select upwards.
 * Add Undo button to dock
 * Add Stack navigation to settings?
-* Take a crack at better themeing 
+* Take a crack at better themeing
+* Change Readme to something that means something. 
