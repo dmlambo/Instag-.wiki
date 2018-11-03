@@ -1,0 +1,16 @@
+Before I start opening issues, this will serve as a soundboard/whiteboard as development moves past MVP. 
+
+# Bugs
+
+* Spaces entered in TextModel result in blank tags
+* TextModal doesn't wrap, so entering lists is kind of annoying. 
+
+# Todos
+
+* Refactor/Cleanup (if you have nothing else to do!) 
+* Unify AsyncStorage, and show the loading screen (or block ui some other way) until the Promise is realized.
+* Finish Settings page; add hashtag limit
+* Hook up Select Above/Below, and maybe add a default option to make it select upwards.
+* Add Undo button to dock
+* Add Stack navigation to settings?
+* Take a crack at better themeing 
