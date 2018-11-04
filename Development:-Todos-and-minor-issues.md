@@ -22,3 +22,4 @@ Before I start opening issues, this will serve as a soundboard/whiteboard as dev
 * Some way to show there are children.
 * Tag selection should be modal
 * Consider moving to AppBar.
+* Try out MobX for state management!
