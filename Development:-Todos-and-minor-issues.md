@@ -6,6 +6,7 @@ Before I start opening issues, this will serve as a soundboard/whiteboard as dev
 * TextModal doesn't wrap, so entering lists is kind of annoying. 
 * pasting doesn't work in TextModal
 * ScrollView doesn't scroll out of the way. 
+* FAB doesn't show up on iOS. Maybe ScrollView needs a minHeight?
 
 # Todos
 
@@ -20,3 +21,4 @@ Before I start opening issues, this will serve as a soundboard/whiteboard as dev
 * In using it briefly, it seems like an easy way to discount tags is in order. Segmentation is cumbersome, since there's no easy way to move trees around.
 * Some way to show there are children.
 * Tag selection should be modal
+* Consider moving to AppBar.
