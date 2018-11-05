@@ -2,9 +2,6 @@ Before I start opening issues, this will serve as a soundboard/whiteboard as dev
 
 # Bugs
 
-* Spaces entered in TextModel result in blank tags
-* TextModal doesn't wrap, so entering lists is kind of annoying. 
-* pasting doesn't work in TextModal
 * ScrollView doesn't scroll out of the way. 
 * FAB doesn't show up on iOS. Maybe ScrollView needs a minHeight?
 
