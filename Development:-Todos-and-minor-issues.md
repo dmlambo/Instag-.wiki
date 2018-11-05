@@ -4,6 +4,7 @@ Before I start opening issues, this will serve as a soundboard/whiteboard as dev
 
 * ScrollView doesn't scroll out of the way. 
 * FAB doesn't show up on iOS. Maybe ScrollView needs a minHeight?
+* 'New Section' should be placeholder
 
 # Todos
 
