@@ -11,7 +11,6 @@ Before I start opening issues, this will serve as a soundboard/whiteboard as dev
 * New sections shouldn't be added if the user backs out
 * Utility buttons need more thought. Might just be an icon issue. (apparently ellipses test poorly with people!)
 * Refactor/Cleanup (if you have nothing else to do!) 
-* Unify AsyncStorage, and show the loading screen (or block ui some other way) until the Promise is realized.
 * Hook up Select Above/Below, and maybe add a default option to make it select upwards.
 * Add Undo button to dock
 * Add Stack navigation to settings?
